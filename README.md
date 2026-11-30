@@ -48,6 +48,13 @@ To do it by hand, download the latest file from the table above and install it o
 
 - Get XEL9-Z **only from this page and https://www.xel9.com**.
 - The Windows files are signed by "1Pixel Inc.", and the macOS app is notarized by Apple.
+- The Linux files are signed with our package key (fingerprint `3091 148A C9E3 5E34 B658  D3DC C4B1 7B12 77B8 5EC9`, [public key](https://xel9downloads.blob.core.windows.net/apt/xel9-archive-keyring.asc)):
+  ```bash
+  curl -fsSL https://xel9downloads.blob.core.windows.net/apt/xel9-archive-keyring.asc | gpg --import
+  gpg --verify SHA256SUMS-linux.asc SHA256SUMS-linux && sha256sum -c SHA256SUMS-linux --ignore-missing
+  gpg --verify XEL9-Z_amd64.AppImage.asc XEL9-Z_amd64.AppImage
+  rpm -K XEL9-Z.x86_64.rpm   # after: sudo rpm --import <public key URL above>
+  ```
 - To check that a download is intact, see [Installation and Updates](../../wiki/Installation-and-Updates).
 
 ## Contact
