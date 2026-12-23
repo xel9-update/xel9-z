@@ -1,10 +1,10 @@
-# XEL9-Z
+# XEL9-Zip
 
 **Secure. Compress. Protect.**
 
-XEL9-Z is a file compression app for Windows, macOS and Linux. It opens almost any archive you receive (zip, 7z, rar, alz/egg, tar, iso and more) and keeps your sensitive files in an encrypted vault where nobody can see even the file names without the password. No ads, no prompts to pay.
+XEL9-Zip is a file compression app for Windows, macOS and Linux. It opens almost any archive you receive (zip, 7z, rar, alz/egg, tar, iso and more) and keeps your sensitive files in an encrypted vault where nobody can see even the file names without the password. No ads, no prompts to pay.
 
-![XEL9-Z](https://raw.githubusercontent.com/wiki/xel9-update/xel9-z/images/home.png)
+![XEL9-Zip](https://raw.githubusercontent.com/wiki/xel9-update/xel9-z/images/home.png)
 
 ## Download
 
@@ -12,14 +12,16 @@ These links always give the latest version.
 
 | System | Download |
 |---|---|
-| **Windows 10 and 11** (64-bit) | [XEL9-Z installer (.exe)](../../releases/latest/download/XEL9-Z_x64-setup.exe) |
-| **macOS 11 or later** (Apple Silicon and Intel) | [XEL9-Z disk image (.dmg)](../../releases/latest/download/XEL9-Z_universal.dmg) |
+| **Windows 10 and 11** (64-bit) | [XEL9-Zip installer (.exe)](../../releases/latest/download/XEL9-Z_x64-setup.exe) |
+| **macOS 11 or later** (Apple Silicon and Intel) | [XEL9-Zip disk image (.dmg)](../../releases/latest/download/XEL9-Z_universal.dmg) |
 | **Linux** (64-bit) | [.deb](../../releases/latest/download/XEL9-Z_amd64.deb) · [.rpm](../../releases/latest/download/XEL9-Z.x86_64.rpm) · [AppImage](../../releases/latest/download/XEL9-Z_amd64.AppImage) |
 
 ## Install
 
+The app was called XEL9-Z before; the names of the files still say so.
+
 - **Windows:** run the downloaded file and follow the steps. The publisher is shown as "1Pixel Inc."
-- **macOS:** open the `.dmg` and drag XEL9-Z into the **Applications** folder.
+- **macOS:** open the `.dmg` and drag XEL9-Zip into the **Applications** folder.
 - **Linux:** double-click the `.deb` or `.rpm` to install it. The AppImage runs as it is once you make it executable.
 
 ## What it does
@@ -46,7 +48,7 @@ To do it by hand, download the latest file from the table above and install it o
 
 ## Download safely
 
-- Get XEL9-Z **only from this page and https://www.xel9.com**.
+- Get XEL9-Zip **only from this page and https://www.xel9.com**.
 - The Windows files are signed by "1Pixel Inc.", and the macOS app is notarized by Apple.
 - The Linux files are signed with our package key (fingerprint `3091 148A C9E3 5E34 B658  D3DC C4B1 7B12 77B8 5EC9`, [public key](https://xel9downloads.blob.core.windows.net/apt/xel9-archive-keyring.asc)):
   ```bash
@@ -65,4 +67,4 @@ For questions and problem reports, use the contact details on the [website](http
 
 © 2026 XEL9 by 1Pixel Inc. All Rights Reserved.
 
-XEL9-Z is software of 1Pixel Inc. The files here are provided for installing and updating the app; modifying, redistributing or selling them without permission is not allowed. Licenses of the open-source components are listed in the app under **Settings → About**.
+XEL9-Zip is software of 1Pixel Inc. The files here are provided for installing and updating the app; modifying, redistributing or selling them without permission is not allowed. Licenses of the open-source components are listed in the app under **Settings → About**.
